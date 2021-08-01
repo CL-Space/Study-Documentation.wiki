@@ -8,7 +8,7 @@
 <h2>FRONT END</h2>
 <ul> 
 <li>Java Script</li>
-<li>React</li>
+<li>❄React</li>
 </ul>
 
 <h2>BACK END</h2>
